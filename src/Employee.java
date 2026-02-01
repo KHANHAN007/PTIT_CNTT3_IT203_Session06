@@ -17,7 +17,7 @@ public class Employee {
         this.salary = 0;
     }
 
-    // 3️Constructor đầy đủ mã, tên, lương
+    // Constructor đầy đủ mã, tên, lương
     public Employee(String id, String name, double salary) {
         this.id = id;
         this.name = name;
